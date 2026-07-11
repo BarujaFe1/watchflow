@@ -110,13 +110,17 @@ npx vercel --prod
 
 Configure as mesmas env vars no painel Vercel. Production branch: `main`.
 
+Demo atual: https://watchflow-delta.vercel.app
+
+Para auto-deploy via GitHub: no dashboard Vercel do projeto `watchflow`, conecte o repositório `BarujaFe1/watchflow` (a CLI pode falhar no link se o token não tiver write no repo).
+
 ## 9. Design system
 
 - Ink `#0B0C0E`, surface `#14161A` / `#1C1F26`
 - Accent cobre `#C4843A`
 - Cream `#F2EDE6`, muted `#9A948A`
 - Sans: Geist · Serif: Instrument Serif
-- Motion: Framer Motion + `prefers-reduced-motion` global
+- Motion: CSS transitions sutis + `prefers-reduced-motion` global (Framer Motion pode ser reintroduzido quando o registry estiver estável)
 
 ## 10. Limitações conhecidas
 
