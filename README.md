@@ -8,11 +8,11 @@ Planejador adaptativo pessoal para acompanhar séries na ordem definida — com 
 
 ## Demo
 
-**Produção:** https://watchflow-delta.vercel.app
+**Produção:** https://watchflow-baruja-fe.vercel.app
 
 Repositório: https://github.com/BarujaFe1/watchflow
 
-> Nota: o deploy inicial foi feito via CLI. Para auto-deploy em pushes na `main`, conecte o repositório GitHub ao projeto Vercel `baruja-fe/watchflow` no dashboard (a CLI não tinha permissão de write no link GitHub).
+> Para auto-deploy em pushes na `main`, conecte o repositório GitHub ao projeto Vercel `baruja-fe/watchflow` no dashboard (Settings → Git).
 
 ## Funcionalidades
 
